@@ -1,0 +1,25 @@
+extension/encoding/googlecloudlogentryencodingextension/log_entry_test.go
+  4bf29c67dd97da78 115,117,119-135,139,142,144,146
+extension/encoding/googlecloudlogentryencodingextension/log_entry.go
+  4bf29c67dd97da78 70-82,248-249,260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "56036737ee9167fefd5c78addead7aea99509960",
+  "prompts": {
+    "4bf29c67dd97da78": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2811c306-cf05-4c8c-9ba8-69482fe7396b",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "tpilewicz",
+      "messages": [],
+      "total_additions": 63,
+      "total_deletions": 33,
+      "accepted_lines": 45,
+      "overriden_lines": 0
+    }
+  }
+}
