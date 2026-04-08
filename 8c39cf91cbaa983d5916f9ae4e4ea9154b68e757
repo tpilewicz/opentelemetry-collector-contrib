@@ -1,0 +1,25 @@
+extension/encoding/googlecloudlogentryencodingextension/log_entry_test.go
+  4bf29c67dd97da78 115,117,119-135,142,144,146
+.chloggen/45214-allow-h2-protocol.yaml
+  4bf29c67dd97da78 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.5",
+  "base_commit_sha": "8c39cf91cbaa983d5916f9ae4e4ea9154b68e757",
+  "prompts": {
+    "4bf29c67dd97da78": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2811c306-cf05-4c8c-9ba8-69482fe7396b",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "tpilewicz",
+      "messages": [],
+      "total_additions": 0,
+      "total_deletions": 0,
+      "accepted_lines": 24,
+      "overriden_lines": 0
+    }
+  }
+}
